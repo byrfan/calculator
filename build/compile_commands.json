@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/byrfan/proj/calculator/build",
+  "command": "/usr/sbin/c++ -DWXUSINGDLL -D_FILE_OFFSET_BITS=64 -D__WXGTK3__ -D__WXGTK__ -isystem /usr/lib/wx/include/gtk3-unicode-3.2 -isystem /usr/include/wx-3.2 -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles/calculator.dir/main.cpp.o -c /home/byrfan/proj/calculator/main.cpp",
+  "file": "/home/byrfan/proj/calculator/main.cpp",
+  "output": "CMakeFiles/calculator.dir/main.cpp.o"
+}
+]

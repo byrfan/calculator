@@ -1,0 +1,1 @@
+/usr/sbin/c++ -Wl,--dependency-file=CMakeFiles/calculator.dir/link.d CMakeFiles/calculator.dir/main.cpp.o -o calculator  -lwx_gtk3u_core-3.2 -lwx_baseu-3.2
