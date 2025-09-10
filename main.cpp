@@ -18,7 +18,7 @@ public:
         vbox->Add(display, 0, wxEXPAND | wxALL, 10);
 
         const wxString keys[] = {
-            "C",  "⌫",  "(",  ")",
+            "C",  "BKSP",  "(",  ")",
             "7",  "8",  "9",  "/",
             "4",  "5",  "6",  "*",
             "1",  "2",  "3",  "-",
@@ -48,7 +48,7 @@ private:
             display->Clear();
             return;
         }
-        if (k == "⌫") {             // backspace
+        if (k == "BKSP") {             // backspace
             auto s = display->GetValue();
             if (!s.empty()) {
                 s.RemoveLast();
